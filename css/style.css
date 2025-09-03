@@ -1,0 +1,120 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: red;
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #333;
+  padding: 0.5rem 1rem;
+  color: #fff;
+  position: relative;
+}
+
+/* Nav Left */
+.nav-left ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-left ul li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem;
+}
+
+.nav-left ul li a:hover {
+  background: #444;
+  border-radius: 4px;
+}
+
+/* Logo Center */
+.logo a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Nav Right */
+.nav-right {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-right a {
+  color: #fff;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+/* Hamburger menu (hidden by default) */
+.hamburger {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* Hide checkbox */
+.menu-toggle {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-left {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #333;
+    display: none;
+    flex-direction: column;
+  }
+
+  .nav-left ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-left ul li {
+    border-top: 1px solid #444;
+  }
+
+  .nav-left ul li a {
+    display: block;
+    padding: 1rem;
+  }
+
+  /* Show nav when menu is toggled */
+  .menu-toggle:checked ~ .nav-left {
+    display: flex;
+  }
+
+  /* Show hamburger */
+  .hamburger {
+    display: block;
+  }
+
+  /* Center logo and keep right icons visible */
+  .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .nav-right .profile {
+    display: none;
+  }
+}

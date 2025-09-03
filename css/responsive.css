@@ -1,0 +1,118 @@
+/*
+====================================
+Medium Screen - Others
+====================================
+*/
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+  .achieve-success-area .success-lf h3 {
+    font-size: 32px;
+  }
+  .success-title h2 {
+    font-size: 70px;
+  }
+
+
+}
+
+/*
+====================================
+Small Screen - Tablate
+====================================
+*/
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .achieve-success-area {
+    text-align: center;
+  }
+   
+  .achieve-success-area .srow2 {
+    flex-direction: column-reverse;
+  }
+
+  .success-title h2 {
+    font-size: 54px;
+  }
+
+
+}
+
+/*
+====================================
+Small Screen - Mobile
+====================================
+*/
+@media screen and (min-width: 576px) and (max-width: 767px) {
+  .hero-title {
+    font-size: 70px;
+  }
+  .hero-subtitle {
+    font-size: 21px;
+  }
+
+  .achieve-success-area .success-lf {
+    text-align: center;
+  }
+
+  .success-title h2 {
+    font-size: 29px;
+    margin-bottom: 50px;
+  }
+
+  .achieve-success-area .success-lf h3 {
+    font-size: 22px;
+    margin-bottom: 27px;
+    margin-top: 30px;
+  }
+
+  
+  .achieve-success-area .srow2 {
+    flex-direction: column-reverse;
+  }
+
+  
+
+}
+
+/*
+====================================
+Xtra Small Screen - Small Mobile
+====================================
+*/
+@media screen and (max-width: 576px) {
+
+  .hero-title {
+    font-size: 60px;
+  }
+  .hero-subtitle {
+    font-size: 13px;
+  }
+
+  .success-title h2 {
+    font-size: 29px;
+    margin-bottom: 25px;
+  }
+
+  .achieve-success-area .success-lf {
+    text-align: center;
+  }
+  .achieve-success-area .success-lf h3 {
+    font-size: 16px;
+    margin-top: 30px;
+  }
+
+
+  .achieve-success-area .srow2 {
+    flex-direction: column-reverse;
+  }
+
+  .achieve-success-area .success-lf {
+    text-align: center !important;
+  }
+ 
+
+
+
+
+
+
+  
+}
